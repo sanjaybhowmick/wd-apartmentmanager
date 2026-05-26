@@ -1,0 +1,161 @@
+:root {
+    --primary-color: #7c4a33;
+    --secondary-color: #a67c52;
+    --accent-color: #d4af37;
+    --bg-light: #fdfaf7;
+    --sidebar-bg: #3e2723;
+    --sidebar-text: #efebe9;
+    --sidebar-hover: #5d4037;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-light);
+    color: #444;
+}
+
+/* Sidebar Styling */
+#sidebar {
+    min-width: 250px;
+    max-width: 250px;
+    background: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    transition: all 0.3s;
+    height: 100vh;
+    position: fixed;
+    z-index: 999;
+}
+
+#sidebar .sidebar-header {
+    padding: 20px;
+    background: rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+#sidebar .sidebar-header h3 {
+    color: var(--accent-color);
+    margin: 0;
+    font-weight: 700;
+}
+
+#sidebar ul.components {
+    padding: 20px 0;
+}
+
+#sidebar ul li a {
+    padding: 12px 20px;
+    font-size: 1.1em;
+    display: block;
+    color: var(--sidebar-text);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#sidebar ul li a:hover {
+    background: var(--sidebar-hover);
+    color: #fff;
+}
+
+#sidebar ul li.active > a {
+    background: var(--primary-color);
+    color: #fff;
+    border-left: 5px solid var(--accent-color);
+}
+
+#sidebar ul li a i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Content Area */
+#content {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    min-height: 100vh;
+    transition: all 0.3s;
+}
+
+.navbar {
+    padding: 15px 10px;
+    background: #fff;
+    border: none;
+    border-radius: 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Dashboard Cards */
+.card-counter {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card-counter:hover {
+    transform: translateY(-5px);
+}
+
+.card-counter .card-body {
+    padding: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.card-counter i {
+    font-size: 3rem;
+    opacity: 0.3;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.card-counter .count-numbers {
+    font-size: 2rem;
+    font-weight: 700;
+    display: block;
+}
+
+.card-counter .count-name {
+    font-style: italic;
+    text-transform: capitalize;
+    opacity: 0.8;
+    display: block;
+    font-size: 1.1rem;
+}
+
+/* Theme Colors */
+.bg-brown { background-color: var(--primary-color) !important; color: #fff; }
+.bg-gold { background-color: var(--accent-color) !important; color: #fff; }
+.text-brown { color: var(--primary-color) !important; }
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--sidebar-bg);
+    border-color: var(--sidebar-bg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #sidebar {
+        margin-left: -250px;
+    }
+    #sidebar.active {
+        margin-left: 0;
+    }
+    #content {
+        width: 100%;
+        margin-left: 0;
+    }
+    #content.active {
+        width: calc(100% - 250px);
+        margin-left: 250px;
+    }
+}
