@@ -1,0 +1,12 @@
+# IDE / Workspace
+apartmentmanager.code-workspace
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+*.log
+temp/
+tmp/
