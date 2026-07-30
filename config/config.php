@@ -13,7 +13,7 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 // Site URL and Paths
-define('SITE_URL', 'http://localhost/projects/apartmentmanager');
+define('SITE_URL', 'http://localhost/projects/apartmentmanagement');
 define('BASE_PATH', dirname(__DIR__));
 
 // Timezone
